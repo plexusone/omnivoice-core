@@ -6,7 +6,7 @@ require (
 	github.com/grokify/mogo v0.75.0
 	github.com/invopop/jsonschema v0.14.0
 	github.com/plexusone/terminology-spec v0.2.0
-	github.com/redis/go-redis/v9 v9.23.0
+	github.com/redis/go-redis/v9 v9.24.1
 	github.com/spf13/cobra v1.10.2
 	google.golang.org/grpc v1.85.0
 	google.golang.org/protobuf v1.36.12
