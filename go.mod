@@ -3,7 +3,7 @@ module github.com/plexusone/omnivoice-core
 go 1.26.4
 
 require (
-	github.com/grokify/mogo v0.75.0
+	github.com/grokify/mogo v0.76.1
 	github.com/invopop/jsonschema v0.14.0
 	github.com/plexusone/terminology-spec v0.2.0
 	github.com/redis/go-redis/v9 v9.24.1
